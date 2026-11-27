@@ -7,8 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-<div class="wordwrap">I am a postdoctoral researcher in small area estimation and spatial statistics at the Department of Methodology, Statistics & Data Science at Utrecht University. At UU, I am a member of the SAESI <a href="https://www.angelomoretti.org/saesi-lab/people">lab</a> and the Data Quality research <a href="https://dataquality.sites.uu.nl/who-is-who/">group</a>. I am also an associated member in the Stochastics <a href="https://www.cwi.nl/en/research/stochastics/">group</a> at CWI. <br>
-My research interests are spatial statistics, uncertainty quantification, estimation theory and stochastic modelling. I also enjoy teaching. Outside of work, my hobbies include reading, running, cooking and trivia.</div>
+<div class="wordwrap">I am a postdoctoral researcher in small area estimation and spatial statistics at the Department of Methodology, Statistics & Data Science at Utrecht University. At UU, I am a member of the SAESI <a href="https://www.angelomoretti.org/saesi-lab/people">lab</a> and the Data Quality research <a href="https://dataquality.sites.uu.nl/who-is-who/">group</a>. I am also an associated member in the Stochastics <a href="https://www.cwi.nl/en/research/stochastics/">group</a> at CWI.<br><br>My research interests are spatial statistics, uncertainty quantification, estimation theory and stochastic modelling. I also enjoy teaching. Outside of work, my hobbies include reading, running, cooking and trivia.</div>
 
 ## Featured publications
 
