@@ -1,12 +1,11 @@
 ---
 permalink: /
-title: ""
+title: "About me"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-## About me
 
 <div class="wordwrap">I am a postdoctoral researcher in statistics at Utrecht University. Before this, I was a PhD student in the Stochastics group at CWI and a guest doctoral researcher at the University of Twente. My research interests are spatial statistics, uncertainty quantification, estimation theory and stochastic modelling. I also enjoy teaching. Outside of work, my hobbies include reading, running, cooking and trivia.</div>
 
