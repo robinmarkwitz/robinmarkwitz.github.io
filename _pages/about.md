@@ -1,13 +1,31 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: ""
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
+## About me
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+<div class="wordwrap">I am a postdoctoral researcher in statistics at Utrecht University. Before this, I was a PhD student in the Stochastics group at CWI and a guest doctoral researcher at the University of Twente. My research interests are spatial statistics, uncertainty quantification, estimation theory and stochastic modelling. I also enjoy teaching. Outside of work, my hobbies include reading, running, cooking and trivia.</div>
+
+## Featured publications
+
+{% if site.author.googlescholar %}
+  <div class="wordwrap">For a full list of my publications, see my <a href="/files/robinmarkwitz_cv.pdf">CV</a>. You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>. Here is a selection of recent publications:</div>
+{% endif %}
+
+- Markwitz, R.L., Moretti, A. & Salvatore, C. (2026). A spatial Fay-Herriot model when the auxiliary variables are based on non-traditional data. *ArXiv*. <a href="https://doi.org/10.48550/arXiv.2608.09626">`https://doi.org/10.48550/arXiv.2608.09626`</a>.
+- Lieshout, M.N.M. & Markwitz, R.L. (2024). A non-homogeneous alternating renewal process model for interval censoring. *Journal of Applied Probability, 62*, 494-515. <a href="https://doi.org/10.1017/jpr.2024.54">`https://doi.org/10.1017/jpr.2024.54`</a>.
+- Lieshout, M.N.M. & Markwitz, R.L. (2023). State estimation for aoristic models. *Scandinavian Journal of Statistics, 50*, 1068-1089. <a href="https://doi.org/10.1111/sjos.12619">`https://doi.org/10.1111/sjos.12619`</a>.
+
+## Teaching
+
+I am currently teaching the course *Kennismaking met Onderzoeksmethoden en Statistiek* at Utrecht University.
+
+
+<!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 
  You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
 
@@ -53,4 +71,4 @@ Example: editing a Markdown file for a talk
 
 For more info
 ------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful. -->
