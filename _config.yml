@@ -34,11 +34,11 @@ author:
 
   # Academic websites
   academia         : # URL
-  arxiv            : "http://arxiv.org/a/markwitz_r_1"
+  arxiv            : # URL
   googlescholar    : "https://scholar.google.com/citations?user=Iq8ZD2gAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/0000-0001-5459-1692"
+  orcid            : # URL
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -62,7 +62,7 @@ author:
   flickr           : # Username
   foursquare       : # Username
   goodreads        : # Username
-  google_plus      : # Username
+  google_plus      : # UsernameW
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
